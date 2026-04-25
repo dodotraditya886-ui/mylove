@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Cerita Kita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-buku">
+
+    <audio id="bgMusic" src="musik.mp3" loop></audio>
+
+    <a href="index.html" class="back-btn">🔙 Kembali</a>
+
+    <div class="romantic-quote" id="quoteContainer">
+        Everyone has someone special in their life, for me that person is you.
+    </div>
+
+    <div class="book-container" id="myBook">
+        <div class="book-cover-left" id="backCover"></div>
+
+        <div class="page" id="pCover" onclick="openBookAndPlayMusic()">
+            <div class="page-front">
+                <h2 class="cover-title">99 ways I fell in love with you</h2>
+                <div class="playlist-ui">
+                    <div class="song-title">For you</div>
+                    <div class="artist">Annisa</div>
+                    <div class="controls">
+                        <span>⏮</span>
+                        <div class="play-btn-visual">▶</div>
+                        <span>⏭</span>
+                    </div>
+                </div>
+                <p class="click-to-open">(Click to open & play song)</p>
+            </div>
+            <div class="page-back">
+                <h2 style="font-family: 'Dancing Script'; opacity: 0.3;">Narajuna</h2>
+            </div>
+        </div>
+
+        <div class="page" id="p1" onclick="flipPage('p1')">
+            <div class="page-front">
+                <img src="gf1.png" alt="Foto 1">
+                <p>Your smile brightens my darkest day.</p>
+            </div>
+            <div class="page-back"></div>
+        </div>
+
+        <div class="page" id="p2" onclick="flipPage('p2')">
+            <div class="page-front">
+                <img src="gf2.jpeg" alt="Foto 2">
+                <p>Every moment with you is a treasure.</p>
+            </div>
+            <div class="page-back"></div>
+        </div>
+
+        <div class="page" id="p3" onclick="flipPage('p3')">
+            <div class="page-front">
+                <img src="gf3.png" alt="Foto 3">
+                <p>You make ordinary days extraordinary.</p>
+            </div>
+            <div class="page-back"></div>
+        </div>
+
+        <div class="page" id="p4" onclick="flipPage('p4')">
+            <div class="page-front">
+                <img src="image.jpeg" alt="Foto 4">
+                <p>You kindness inspire s me every day.</p>
+            </div>
+            <div class="page-back"></div>
+        </div>
+
+        <div class="page" id="p5" onclick="goToGallery()">
+            <div class="page-front">
+                <img src="gf.jpeg" alt="Foto 5">
+                <p>
+I fall in love with you more each day.
+<br><span style="font-size:20px; color:#888;">Klik untuk lanjut ❤️</span></p>
+            </div>
+            <div class="page-back"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
